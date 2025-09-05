@@ -1,0 +1,2 @@
+# NLP Finetuning Benchmark
+This project compares different Transformer models to detect deceptive text. It combines data from dailyDialog, general deception, and LIAR, to train a DistilBERT, ELECTRA, and RoBERTa model, and evaluate their accuracy and speed.
